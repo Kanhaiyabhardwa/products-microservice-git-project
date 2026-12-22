@@ -50,6 +50,6 @@ public class ProductController {
 		return productService.updateStock(productId, stockQuantity);
 	}
 	
-	//test for commit change 
+	//test for commit change ddddddddddddddddddddddddddddddd
 	
 }
